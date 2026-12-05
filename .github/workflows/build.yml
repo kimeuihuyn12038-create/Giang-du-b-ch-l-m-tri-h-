@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: Camer-Android-Project.zip
+      - run: jang jang jang.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
