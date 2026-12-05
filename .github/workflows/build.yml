@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip Camera-Android-Project.zip
+      - run: unzip Camer-Android-Project.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
